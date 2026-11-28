@@ -4,3 +4,7 @@ data/
 lib/
 share/
 state/
+
+git/*
+!git/*.bat
+!git/gitconfig
