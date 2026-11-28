@@ -1,6 +1,9 @@
 bin/
+cache/
+data/
 lib/
 share/
+state/
 nvim-data/
 
 git/*
